@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<a href="/contact/">Go to Contact Page</a>
+
+<div class="gallery">
+    <img src="{% static 'image/img1.jpg' %}">
+    <p>computer</p>
+    
+
+    <img src="{% static 'image/img2.jpg' %}">
+    <p>Laptop</p>
+
+
+    <img src="{% static 'image/img3.jpg' %}">
+    <p>Artificial intelligence</p>
+
+</div>
+
+</body>
+</html>

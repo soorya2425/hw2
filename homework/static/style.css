@@ -1,0 +1,30 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    color: darkblue;
+    margin: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
